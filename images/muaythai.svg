@@ -1,0 +1,31 @@
+<!-- SVG de Muay Thai -->
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="muaygrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6b35;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff8f00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#muaygrad)"/>
+  
+  <!-- Lutador de Muay Thai -->
+  <g fill="white" opacity="0.9">
+    <!-- Cabeça -->
+    <circle cx="200" cy="80" r="35"/>
+    <!-- Corpo -->
+    <rect x="175" y="115" width="50" height="80" rx="25"/>
+    <!-- Braços -->
+    <rect x="140" y="125" width="25" height="50" rx="12"/>
+    <rect x="235" y="125" width="25" height="50" rx="12"/>
+    <!-- Pernas -->
+    <rect x="185" y="195" width="15" height="60" rx="7"/>
+    <rect x="200" y="195" width="15" height="60" rx="7"/>
+    <!-- Luvas -->
+    <circle cx="130" cy="150" r="15" fill="#ffc107"/>
+    <circle cx="270" cy="150" r="15" fill="#ffc107"/>
+  </g>
+  
+  <!-- Texto -->
+  <text x="200" y="280" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold">MUAY THAI</text>
+</svg>

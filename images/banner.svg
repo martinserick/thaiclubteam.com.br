@@ -1,0 +1,35 @@
+<!-- SVG de banner com tema de luta -->
+<svg width="1200" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="1200" height="400" fill="url(#grad1)"/>
+  
+  <!-- Silhuetas de lutadores -->
+  <g fill="#ffc107" opacity="0.8">
+    <circle cx="300" cy="200" r="60"/>
+    <rect x="270" y="260" width="60" height="100" rx="10"/>
+    <rect x="250" y="280" width="30" height="60" rx="15"/>
+    <rect x="320" y="280" width="30" height="60" rx="15"/>
+    <rect x="260" y="360" width="25" height="40" rx="12"/>
+    <rect x="315" y="360" width="25" height="40" rx="12"/>
+  </g>
+  
+  <g fill="#667eea" opacity="0.6">
+    <circle cx="900" cy="200" r="60"/>
+    <rect x="870" y="260" width="60" height="100" rx="10"/>
+    <rect x="850" y="280" width="30" height="60" rx="15"/>
+    <rect x="920" y="280" width="30" height="60" rx="15"/>
+    <rect x="860" y="360" width="25" height="40" rx="12"/>
+    <rect x="915" y="360" width="25" height="40" rx="12"/>
+  </g>
+  
+  <!-- Texto -->
+  <text x="600" y="150" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold">THAI CLUB TEAM</text>
+  <text x="600" y="200" fill="#ffc107" text-anchor="middle" font-family="Arial, sans-serif" font-size="24">MUAY THAI • JIU JITSU</text>
+  <text x="600" y="250" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-size="18">Transforme sua vida através das artes marciais</text>
+</svg>

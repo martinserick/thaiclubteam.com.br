@@ -1,0 +1,33 @@
+<!-- SVG de Jiu Jitsu -->
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="jiugrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="400" height="300" fill="url(#jiugrad)"/>
+  
+  <!-- Lutadores de Jiu Jitsu no solo -->
+  <g fill="white" opacity="0.9">
+    <!-- Lutador 1 -->
+    <circle cx="150" cy="150" r="25"/>
+    <ellipse cx="150" cy="180" rx="40" ry="20"/>
+    <rect x="130" y="165" width="20" height="30" rx="10"/>
+    <rect x="160" y="165" width="20" height="30" rx="10"/>
+    
+    <!-- Lutador 2 -->
+    <circle cx="250" cy="180" r="25"/>
+    <ellipse cx="250" cy="210" rx="40" ry="20"/>
+    <rect x="230" y="195" width="20" height="30" rx="10"/>
+    <rect x="260" y="195" width="20" height="30" rx="10"/>
+  </g>
+  
+  <!-- Kimono belt -->
+  <rect x="120" y="175" width="60" height="8" fill="#ffc107" rx="4"/>
+  <rect x="220" y="205" width="60" height="8" fill="#000" rx="4"/>
+  
+  <!-- Texto -->
+  <text x="200" y="280" fill="white" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold">JIU JITSU</text>
+</svg>
